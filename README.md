@@ -8,6 +8,8 @@ A small clinic site lets patients request appointments and lets staff read those
 
 **Proof:** 41 tests pass on Node 22 and Node 26. 19 of 19 planted problems are caught (one per fix, plus one for the demo notice on the form). Dependency scan and secrets scan are clean. Full report: [docs/security-check-report.pdf](docs/security-check-report.pdf).
 
+**Live demo:** https://larkspan-security-check.vercel.app (the public page, form and security headers; staff login is off on the live site).
+
 ![The Larkspan Physio demo page: an appointment request form and a short FAQ](docs/screenshot-home.png)
 
 Excerpt of real output from `npm test` and `npm run controls` (build workspace, Node 26.15.0, Next.js 16.5.1):
