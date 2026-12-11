@@ -1,0 +1,7 @@
+# Use gitleaks' built-in rules; skip installed packages and build output.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Third-party and generated folders"
+paths = ['''(^|/)node_modules/''', '''(^|/)\.next/''']
